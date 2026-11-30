@@ -1,0 +1,12 @@
+# Office temporary files
+~$*.xlsx
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
